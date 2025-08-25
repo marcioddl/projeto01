@@ -177,7 +177,7 @@ class _MyHomePageState extends State<MyHomePage> {
       floatingActionButton: FloatingActionButton(
         onPressed: () {
           String pedidosJson = gerarPedidosJSON(nomeLoja, produtos);
-          //print(pedidosJson);
+          print(pedidosJson);
           ScaffoldMessenger.of(
             context,
           ).showSnackBar(SnackBar(content: Text('Pedido Enviado')));
